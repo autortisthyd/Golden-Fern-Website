@@ -1,0 +1,15 @@
+# The repo root IS the theme, so Hostinger can deploy it straight into
+# wp-content/themes/golden-fern without any path juggling.
+
+node_modules/
+package-lock.json
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.vscode/
+.idea/
+
+# Never commit credentials
+*.env
+deploy.env.ps1
