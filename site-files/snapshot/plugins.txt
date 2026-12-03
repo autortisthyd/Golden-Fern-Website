@@ -1,0 +1,14 @@
+name	status	version	update
+hostinger-easy-onboarding	active	3.0.1	unavailable
+hostinger-reach	active	1.8.4	unavailable
+hostinger	active	3.0.78	unavailable
+litespeed-cache	active	7.9.4	none
+google-site-kit	active	1.192.0	none
+wordpress-seo	active	28.9	none
+goldenfern-blog-helper	must-use		
+goldenfern-locale	must-use		
+goldenfern-openai-pixel	must-use		
+hostinger-preview-domain	must-use	1.4.0	
+hostinger-auto-updates	must-use	1.0.10	
+openai-pixel	must-use		
+plugin-change-log	must-use		

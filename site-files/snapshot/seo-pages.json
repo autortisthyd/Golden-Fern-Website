@@ -1,0 +1,1283 @@
+{
+  "generated": "2026-11-30T19:26:45+00:00",
+  "seo_plugin": "yoast",
+  "active_seo_plugins": [
+    "wordpress-seo"
+  ],
+  "sitekit_search_console": {
+    "propertyID": "https://goldenfernschool.com/",
+    "ownerID": 1
+  },
+  "options": {
+    "siteurl": "https://goldenfernschool.com",
+    "home": "https://goldenfernschool.com",
+    "blogname": "Golden Fern School",
+    "blogdescription": "",
+    "permalink_structure": "/%postname%/",
+    "blog_public": "1",
+    "show_on_front": "page",
+    "page_on_front": "63"
+  },
+  "posts": [
+    {
+      "id": 282,
+      "type": "post",
+      "url": "https://goldenfernschool.com/playgroup-nursery-lkg-ukg-difference/",
+      "wp_title": "Playgroup vs Nursery vs LKG vs UKG: The Difference",
+      "modified": "2026-11-16 09:29:46",
+      "elementor": false,
+      "words": 649,
+      "yoast": {
+        "title": "Playgroup vs Nursery vs LKG vs UKG: The Difference",
+        "desc": "Playgroup, Nursery, LKG and UKG explained: what each stage covers, how it differs, and how to tell which class suits your child in a Hyderabad play school.",
+        "focus_kw": "playgroup vs nursery difference",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 672,
+      "type": "post",
+      "url": "https://goldenfernschool.com/best-preschool-daycare-ameenpur-miyapur/",
+      "wp_title": "Best Preschool and Daycare in Ameenpur, Miyapur: A Parent's Guide",
+      "modified": "2026-11-30 09:17:45",
+      "elementor": false,
+      "words": 879,
+      "yoast": {
+        "title": "est Preschool and Daycare in Ameenpur, Miyapur | Golden Fern",
+        "desc": "Searching for a preschool and daycare in Ameenpur, Miyapur? Explore Golden Fern School's early learning programs and daycare facilities.",
+        "focus_kw": "Best Preschool and Daycare in Ameenpur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 659,
+      "type": "post",
+      "url": "https://goldenfernschool.com/preschool-with-daycare-in-miyapur/",
+      "wp_title": "Preschool with Daycare in Miyapur: A Convenient Choice for Working Families",
+      "modified": "2026-11-28 10:28:46",
+      "elementor": false,
+      "words": 1154,
+      "yoast": {
+        "title": "Preschool with Daycare in Miyapur | Golden Fern",
+        "desc": "Looking for a preschool with daycare in Miyapur? Discover how Golden Fern supports working families with early learning and childcare.",
+        "focus_kw": "Preschool with Daycare in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 652,
+      "type": "page",
+      "url": "https://goldenfernschool.com/terms-of-use/",
+      "wp_title": "Terms of Use",
+      "modified": "2026-11-27 11:28:31",
+      "elementor": false,
+      "words": 366,
+      "yoast": {
+        "title": "Terms of Use | Golden Fern School",
+        "desc": "The terms for using the Golden Fern School website: information, enquiries and admissions, content, links and governing law.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 650,
+      "type": "page",
+      "url": "https://goldenfernschool.com/day-care-in-ameenpur-miyapur/",
+      "wp_title": "Best Day Care in Ameenpur and Miyapur, Hyderabad",
+      "modified": "2026-11-27 11:32:56",
+      "elementor": false,
+      "words": 261,
+      "yoast": {
+        "title": "Best Day Care in Ameenpur, Miyapur | Golden Fern",
+        "desc": "Best day care in Ameenpur and day care near Miyapur at Golden Fern School: CCTV, ID-based pickup, police-verified teachers. Call for timings and fees.",
+        "focus_kw": "best day care in Ameenpur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 643,
+      "type": "post",
+      "url": "https://goldenfernschool.com/best-pre-play-school-in-hyderabad-2027-2028-copy/",
+      "wp_title": "Best Pre Play School in Hyderabad for 2027–2028: Finding a Place Where Little Minds Grow",
+      "modified": "2026-11-27 09:06:09",
+      "elementor": false,
+      "words": 683,
+      "yoast": {
+        "title": "Best Pre Play School in Hyderabad 2027–2028 | Golden Fern Copy",
+        "desc": "Best Pre Play School in Hyderabad for 2027–2028. Visit Golden Fern, Miyapur, for early childhood learning.",
+        "focus_kw": "Best Pre Play School in Hyderabad",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 636,
+      "type": "post",
+      "url": "https://goldenfernschool.com/best-preschool-in-miyapur-parent-guide/",
+      "wp_title": "How to Choose the Best Preschool in Miyapur for Your Child: A Parent’s Guide",
+      "modified": "2026-11-26 09:15:32",
+      "elementor": false,
+      "words": 987,
+      "yoast": {
+        "title": "Best Preschool in Miyapur – A Parent's Guide",
+        "desc": "Looking for a preschool in Miyapur? Explore what parents should check before choosing the right school for their child.",
+        "focus_kw": "Best Preschool in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 637,
+      "type": "page",
+      "url": "https://goldenfernschool.com/preschool-and-play-school-nearby-areas/",
+      "wp_title": "Best Preschool in Ameenpur and Playschool Near Miyapur",
+      "modified": "2026-11-27 11:30:27",
+      "elementor": false,
+      "words": 496,
+      "yoast": {
+        "title": "Best Preschool in Ameenpur & Playschool Near Miyapur",
+        "desc": "Best preschool in Ameenpur and best playschool near Miyapur: Golden Fern School serves Srivani Nagar, Maktha and Bolaram. Ages 2.5-6.5. Book a campus visit.",
+        "focus_kw": "best preschool in Ameenpur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 629,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pre-primary-education-miyapur/",
+      "wp_title": "How Pre-Primary Education Builds a Strong Foundation for Learning",
+      "modified": "2026-11-25 11:09:49",
+      "elementor": false,
+      "words": 737,
+      "yoast": {
+        "title": "Pre-Primary Education in Miyapur | Golden Fern world school",
+        "desc": "Discover how pre-primary education builds confidence, creativity and early learning skills at Golden Fern School in Miyapur, Hyderabad.",
+        "focus_kw": "Pre-Primary Education in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 625,
+      "type": "post",
+      "url": "https://goldenfernschool.com/packing-a-preschool-school-bag-simple-checklist/",
+      "wp_title": "Packing a Preschool School Bag: A Simple Checklist for Parents",
+      "modified": "2026-11-24 18:36:59",
+      "elementor": false,
+      "words": 446,
+      "yoast": {
+        "title": "Preschool School Bag Checklist for Parents | Golden Fern",
+        "desc": "Not sure what goes into a preschool bag? A simple checklist for the first day and every day, plus tips to help your child pack on their own.",
+        "focus_kw": "preschool school bag checklist",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 623,
+      "type": "post",
+      "url": "https://goldenfernschool.com/cooking-with-your-preschooler-easy-kitchen-learning/",
+      "wp_title": "Cooking With Your Preschooler: Easy Kitchen Learning at Home",
+      "modified": "2026-11-24 18:36:56",
+      "elementor": false,
+      "words": 414,
+      "yoast": {
+        "title": "Cooking With Preschoolers: Easy Learning | Golden Fern",
+        "desc": "The kitchen is a classroom. Safe, simple ways to cook with a three to five year old and sneak in counting, language and fine motor skills.",
+        "focus_kw": "cooking with preschoolers",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 621,
+      "type": "post",
+      "url": "https://goldenfernschool.com/get-the-most-out-of-a-preschool-parent-teacher-meeting/",
+      "wp_title": "How to Get the Most Out of a Preschool Parent-Teacher Meeting",
+      "modified": "2026-11-24 18:36:52",
+      "elementor": false,
+      "words": 470,
+      "yoast": {
+        "title": "Preschool Parent-Teacher Meeting Tips | Golden Fern",
+        "desc": "A short parent-teacher meeting can tell you a lot. What to ask, what to share and how to follow up so your child benefits.",
+        "focus_kw": "preschool parent teacher meeting",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 619,
+      "type": "post",
+      "url": "https://goldenfernschool.com/raising-a-child-in-telugu-hindi-and-english/",
+      "wp_title": "Raising a Child in Telugu, Hindi and English: A Calm Guide",
+      "modified": "2026-11-24 18:36:49",
+      "elementor": false,
+      "words": 454,
+      "yoast": {
+        "title": "Raising a Child in Telugu, Hindi, English | Golden Fern",
+        "desc": "Many Hyderabad families speak two or three languages at home. How to support a young child learning Telugu, Hindi and English without confusion.",
+        "focus_kw": "multilingual child preschool",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 617,
+      "type": "post",
+      "url": "https://goldenfernschool.com/keeping-preschoolers-cool-and-hydrated-in-hyderabad-summer/",
+      "wp_title": "Keeping Preschoolers Cool and Hydrated in Hyderabad's Summer",
+      "modified": "2026-11-24 18:36:45",
+      "elementor": false,
+      "words": 509,
+      "yoast": {
+        "title": "Preschooler Summer Heat Tips Hyderabad | Golden Fern",
+        "desc": "Hyderabad summers are hot. Practical, everyday ways to keep young children cool, hydrated and comfortable on school days and at play.",
+        "focus_kw": "preschooler summer heat tips",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 615,
+      "type": "post",
+      "url": "https://goldenfernschool.com/rainy-day-indoor-activities-for-preschoolers-hyderabad/",
+      "wp_title": "Rainy-Day Indoor Activities for Preschoolers in Hyderabad",
+      "modified": "2026-11-24 18:36:41",
+      "elementor": false,
+      "words": 456,
+      "yoast": {
+        "title": "Rainy-Day Indoor Activities for Preschoolers | Golden Fern",
+        "desc": "Stuck indoors during the Hyderabad monsoon? Ten easy rainy-day activities for preschoolers using things you already have at home.",
+        "focus_kw": "indoor activities for preschoolers",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 613,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pretend-play-and-role-play-benefits-for-young-children/",
+      "wp_title": "Pretend Play and Role Play: Why Dress-Up Matters for Young Children",
+      "modified": "2026-11-24 18:36:37",
+      "elementor": false,
+      "words": 494,
+      "yoast": {
+        "title": "Pretend Play Benefits for Preschoolers | Golden Fern",
+        "desc": "Doctor, shopkeeper, teacher, mummy: pretend play is real learning. See how role play builds language, empathy and thinking in young children.",
+        "focus_kw": "pretend play for preschoolers",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 611,
+      "type": "post",
+      "url": "https://goldenfernschool.com/helping-a-shy-child-feel-brave-in-a-new-group/",
+      "wp_title": "Helping a Shy Child Feel Brave in a New Group",
+      "modified": "2026-11-24 18:36:34",
+      "elementor": false,
+      "words": 488,
+      "yoast": {
+        "title": "Helping a Shy Child in a New Group | Golden Fern",
+        "desc": "Shyness is not a problem to fix. Gentle ways to help a shy preschooler settle into a new class, make a friend and feel confident.",
+        "focus_kw": "shy child preschool",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 609,
+      "type": "post",
+      "url": "https://goldenfernschool.com/answering-preschooler-why-questions/",
+      "wp_title": "Why? Why? Why? How to Answer Your Preschooler's Endless Questions",
+      "modified": "2026-11-24 18:36:30",
+      "elementor": false,
+      "words": 542,
+      "yoast": {
+        "title": "Preschooler Asking Why? How to Answer | Golden Fern",
+        "desc": "Does your three-year-old ask why all day? Simple ways to answer, when to say 'let's find out', and how curiosity builds learning.",
+        "focus_kw": "preschooler asking why questions",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 607,
+      "type": "post",
+      "url": "https://goldenfernschool.com/attention-span-games-for-preschoolers/",
+      "wp_title": "Building Your Child's Attention Span: 8 Simple Games for Ages 3 to 5",
+      "modified": "2026-11-24 18:36:26",
+      "elementor": false,
+      "words": 513,
+      "yoast": {
+        "title": "Attention Span Games for Preschoolers | Golden Fern",
+        "desc": "Short attention spans are normal at three to five. Eight simple, screen-free games that help preschoolers focus a little longer, one step at a time.",
+        "focus_kw": "attention span for preschoolers",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 605,
+      "type": "post",
+      "url": "https://goldenfernschool.com/picky-eater-preschooler-calm-mealtime-habits/",
+      "wp_title": "Picky Eater at Preschool Age? Calm Mealtime Habits That Help",
+      "modified": "2026-11-24 18:36:23",
+      "elementor": false,
+      "words": 554,
+      "yoast": {
+        "title": "Picky Eater Preschooler? Calm Mealtime Tips | Golden Fern",
+        "desc": "A picky eater at three or four is very common. Calm, simple mealtime habits that help children try new foods without battles at the table.",
+        "focus_kw": "picky eater preschooler",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 603,
+      "type": "post",
+      "url": "https://goldenfernschool.com/is-my-child-ready-for-preschool-signs/",
+      "wp_title": "Is My Child Ready for Preschool? 7 Everyday Signs",
+      "modified": "2026-11-24 18:36:19",
+      "elementor": false,
+      "words": 695,
+      "yoast": {
+        "title": "Is My Child Ready for Preschool? 7 Signs | Golden Fern",
+        "desc": "Not sure if your child is ready for preschool? Seven everyday signs to look for, plus what to do if they are not quite there yet.",
+        "focus_kw": "is my child ready for preschool",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 579,
+      "type": "post",
+      "url": "https://goldenfernschool.com/safe-child-friendly-preschool-miyapur/",
+      "wp_title": "How to Choose a Safe and Child-Friendly Preschool in Miyapur",
+      "modified": "2026-11-24 17:59:17",
+      "elementor": false,
+      "words": 1156,
+      "yoast": {
+        "title": "Safe & Child-Friendly Preschool in Miyapur | Golden Fern",
+        "desc": "Looking for a Safe and Child-Friendly Preschool in Miyapur? Discover joyful early learning at Golden Fern School, Hyderabad.",
+        "focus_kw": "Safe and Child-Friendly Preschool in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 281,
+      "type": "post",
+      "url": "https://goldenfernschool.com/documents-required-play-school-admission-hyderabad/",
+      "wp_title": "Documents Required for Play School Admission in Hyderabad",
+      "modified": "2026-11-24 17:59:20",
+      "elementor": false,
+      "words": 629,
+      "yoast": {
+        "title": "Documents Required for Play School Admission in Hyderabad",
+        "desc": "Planning play school admission in Hyderabad? See the documents most schools ask for, how to get them ready early, and the admission steps to expect.",
+        "focus_kw": "documents required for play school admission",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 568,
+      "type": "post",
+      "url": "https://goldenfernschool.com/preschool-in-miyapur-2/",
+      "wp_title": "Play-Based Learning at a Preschool in Miyapur – Helping Children Learn Through Fun",
+      "modified": "2026-11-24 17:59:15",
+      "elementor": false,
+      "words": 608,
+      "yoast": {
+        "title": "Play-Based Learning at a Preschool in Miyapur | Golden Fern",
+        "desc": "Looking for a preschool in Miyapur? Explore joyful play-based learning at Golden Fern School. Give your child a happy start!",
+        "focus_kw": "play-based learning preschool Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 560,
+      "type": "post",
+      "url": "https://goldenfernschool.com/play-school-near-ameenpur-miyapur/",
+      "wp_title": "Play School Near Ameenpur and Miyapur: What Parents Should Check Before Admission",
+      "modified": "2026-11-24 17:59:12",
+      "elementor": false,
+      "words": 1133,
+      "yoast": {
+        "title": "Play School Near Ameenpur & Miyapur | Golden Fern",
+        "desc": "Explore a play school near Ameenpur and Miyapur. Discover preschool programmes at Golden Fern School.",
+        "focus_kw": "Play School Near Ameenpur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 517,
+      "type": "post",
+      "url": "https://goldenfernschool.com/5-discipline-rules-for-kids/",
+      "wp_title": "Teach These 5 Discipline Rules to Your Child for a Better Future",
+      "modified": "2026-11-20 06:23:00",
+      "elementor": false,
+      "words": 631,
+      "yoast": {
+        "title": "5 Discipline Rules Every Parent Should Teach Their Child",
+        "desc": "Discover 5 discipline rules for kids to build good habits, confidence and responsibility at Golden Fern School, Miyapur, Hyderabad.",
+        "focus_kw": "Discipline Rules for Kids",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 417,
+      "type": "post",
+      "url": "https://goldenfernschool.com/preschool-in-miyapur/",
+      "wp_title": "Preschool in Miyapur: Helping Your Child Take the First Step",
+      "modified": "2026-11-20 06:23:45",
+      "elementor": false,
+      "words": 896,
+      "yoast": {
+        "title": "Preschool in Miyapur | Golden Fern School",
+        "desc": "Looking for a preschool in Miyapur? Golden Fern School offers play-based learning, engaging activities and child-friendly facilities.",
+        "focus_kw": "Preschool in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 410,
+      "type": "post",
+      "url": "https://goldenfernschool.com/keep-children-away-from-mobile-phones/",
+      "wp_title": "How to Keep Children Away from Mobile Phones: A Guide for Parents",
+      "modified": "2026-11-20 06:23:07",
+      "elementor": false,
+      "words": 929,
+      "yoast": {
+        "title": "How to Keep Children Away from Mobile Phones – 7 Tips",
+        "desc": "Learn 7 simple ways to keep children away from mobile phones. Discover parenting tips to reduce screen time and build healthy habits.",
+        "focus_kw": "keep children away from mobile phones",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 404,
+      "type": "post",
+      "url": "https://goldenfernschool.com/best-school-for-your-child/",
+      "wp_title": "How to Choose the Best School for Your Child: A Parent's Guide",
+      "modified": "2026-11-20 06:23:42",
+      "elementor": false,
+      "words": 565,
+      "yoast": {
+        "title": "Best School for Your Child | Golden Fern School",
+        "desc": "Choose the best school for your child at Golden Fern School, Miyapur, Hyderabad. Explore a better learning environment for young minds.",
+        "focus_kw": "Best School for Your Child",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 280,
+      "type": "post",
+      "url": "https://goldenfernschool.com/best-play-school-in-miyapur-checklist/",
+      "wp_title": "How to Choose the Best Play School in Miyapur: A Checklist",
+      "modified": "2026-11-16 12:01:26",
+      "elementor": false,
+      "words": 919,
+      "yoast": {
+        "title": "How to Choose the Best Play School in Miyapur: A Checklist",
+        "desc": "Choosing a play school in Miyapur? Use this parent checklist for safety, teachers, curriculum and hygiene, plus questions to ask on a campus visit.",
+        "focus_kw": "best play school in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 242,
+      "type": "page",
+      "url": "https://goldenfernschool.com/teachers/",
+      "wp_title": "Qualified, Police-Verified Preschool Teachers",
+      "modified": "2026-11-14 11:33:24",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Our Teachers: Trained Preschool Staff | Golden Fern School",
+        "desc": "Our teachers are ECCE-qualified or Montessori-trained, police-verified and trained regularly in NEP 2020 methods. Meet the Golden Fern team.",
+        "focus_kw": "trained preschool teachers Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 243,
+      "type": "page",
+      "url": "https://goldenfernschool.com/welcome/",
+      "wp_title": "Welcome",
+      "modified": "2026-11-20 05:43:56",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "",
+        "desc": "A nurturing pre-KG and playschool in Miyapur with an NEP 2020 play-way curriculum, a safe CCTV-monitored campus and trained teachers. Book a visit.",
+        "focus_kw": "",
+        "noindex": "2",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 244,
+      "type": "page",
+      "url": "https://goldenfernschool.com/testimonials/",
+      "wp_title": "What Parents Say",
+      "modified": "2026-11-20 05:44:00",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "",
+        "desc": "What parents say about Golden Fern School, a preschool in Miyapur for playgroup, nursery, LKG and UKG. Book a visit and see it for yourself.",
+        "focus_kw": "",
+        "noindex": "2",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 231,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pre-primary-education-emotional-development/",
+      "wp_title": "How Pre-Primary Education Supports Emotional Development",
+      "modified": "2026-11-20 06:27:05",
+      "elementor": false,
+      "words": 1399,
+      "yoast": {
+        "title": "Emotional Development in Children: Pre-Primary Education",
+        "desc": "Learn how pre-primary education supports emotional development in children through play, stories, friendships, and caring experiences.",
+        "focus_kw": "emotional development in children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 224,
+      "type": "post",
+      "url": "https://goldenfernschool.com/child-adjustment-to-school-a-parents-guide/",
+      "wp_title": "Child Adjustment to School: A Parent's Guide",
+      "modified": "2026-11-20 06:27:08",
+      "elementor": false,
+      "words": 1917,
+      "yoast": {
+        "title": "Child Adjustment to School: A Parent's Guide",
+        "desc": "Learn about child adjustment to school with simple tips for routines, separation, confidence, and a happy start to pre-primary school.",
+        "focus_kw": "child adjustment to school",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 213,
+      "type": "post",
+      "url": "https://goldenfernschool.com/importance-of-play-based-learning-in-pre-primary-education/",
+      "wp_title": "Importance of Play-Based Learning in Pre-Primary Education",
+      "modified": "2026-11-21 09:28:49",
+      "elementor": false,
+      "words": 2155,
+      "yoast": {
+        "title": "Importance of Play-Based Learning in Pre-Primary Education",
+        "desc": "Discover how play based learning supports creativity, communication, confidence, problem-solving, and school readiness in children..",
+        "focus_kw": "play based learning",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 203,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pre-primary-education-confidence-independence/",
+      "wp_title": "How Pre-Primary Education Builds Confidence and Independence",
+      "modified": "2026-11-20 06:27:14",
+      "elementor": false,
+      "words": 1669,
+      "yoast": {
+        "title": "Confidence in Young Children: Pre-Primary Education",
+        "desc": "Pre-primary education helps young children build confidence, independence, communication skills, and positive learning habits.",
+        "focus_kw": "confidence in young children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 194,
+      "type": "post",
+      "url": "https://goldenfernschool.com/outdoor-activities-for-children/",
+      "wp_title": "Why Outdoor Activities Are Important for Young Children",
+      "modified": "2026-11-20 06:27:17",
+      "elementor": false,
+      "words": 1432,
+      "yoast": {
+        "title": "Outdoor Activities for Children | Golden Fern School",
+        "desc": "Learn how outdoor activities for children support physical, social, and cognitive development through fun and active play.",
+        "focus_kw": "Outdoor activities for children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 185,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pre-primary-school-age/",
+      "wp_title": "Pre-Primary School Age: What Is the Right Age to Start?",
+      "modified": "2026-11-20 06:27:21",
+      "elementor": false,
+      "words": 1581,
+      "yoast": {
+        "title": "Pre-Primary School Age: What Is the Right Age to Start?",
+        "desc": "Find the right pre-primary school age and learn the signs of school readiness to help your child start school with confidence.",
+        "focus_kw": "pre primary school age",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 167,
+      "type": "post",
+      "url": "https://goldenfernschool.com/art-and-craft-for-preschool-children/",
+      "wp_title": "How Art and Craft Activities Help Preschool Children Learn",
+      "modified": "2026-11-20 06:27:24",
+      "elementor": false,
+      "words": 1626,
+      "yoast": {
+        "title": "Art and Craft for Preschool Children: Learning Benefits",
+        "desc": "Discover how art and craft for preschool children supports creativity, fine motor skills, communication, problem-solving, and early learning",
+        "focus_kw": "art and craft for preschool children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 173,
+      "type": "post",
+      "url": "https://goldenfernschool.com/pre-primary-vs-kindergarten/",
+      "wp_title": "Pre-Primary vs Kindergarten: What Is the Difference?",
+      "modified": "2026-11-20 06:27:27",
+      "elementor": false,
+      "words": 1516,
+      "yoast": {
+        "title": "Pre Primary vs Kindergarten: What Is the Difference?",
+        "desc": "Understand pre primary vs kindergarten, including age, learning approach, school readiness, activities, and key differences for parents.",
+        "focus_kw": "pre primary vs kindergarten",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 158,
+      "type": "post",
+      "url": "https://goldenfernschool.com/educational-activities-for-preschoolers/",
+      "wp_title": "10 Simple Educational Activities for Pre-Primary Children",
+      "modified": "2026-11-20 06:27:30",
+      "elementor": false,
+      "words": 1184,
+      "yoast": {
+        "title": "10 Simple Educational Activities for Preschoolers",
+        "desc": "10 fun, simple educational activities for preschoolers that build early learning, creativity and curiosity. Ideas from Golden Fern School, Miyapur.",
+        "focus_kw": "educational activities for preschoolers",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 139,
+      "type": "post",
+      "url": "https://goldenfernschool.com/screen-time-for-young-children/",
+      "wp_title": "Screen Time and Young Children: Healthy Habits for Parents",
+      "modified": "2026-11-20 06:27:36",
+      "elementor": false,
+      "words": 1479,
+      "yoast": {
+        "title": "Screen Time for Young Children: Healthy Habits for Parents",
+        "desc": "Learn healthy screen time habits for young children and create a balanced routine with play, sleep, learning, and family time.",
+        "focus_kw": "screen time for young children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 130,
+      "type": "post",
+      "url": "https://goldenfernschool.com/good-habits-for-children/",
+      "wp_title": "Importance of Developing Good Habits in Early Childhood",
+      "modified": "2026-11-20 06:27:39",
+      "elementor": false,
+      "words": 1223,
+      "yoast": {
+        "title": "Importance of Good Habits for Children in Early Childhood",
+        "desc": "Simple good habits that build confidence, independence, kindness and healthy routines in young children, and why the early years are the time to start.",
+        "focus_kw": "good habits for children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 113,
+      "type": "post",
+      "url": "https://goldenfernschool.com/music-rhymes-support-early-childhood-learning/",
+      "wp_title": "How Music and Rhymes Support Early Childhood Learning",
+      "modified": "2026-11-20 06:27:42",
+      "elementor": false,
+      "words": 1271,
+      "yoast": {
+        "title": "How Music and Rhymes Support Early Childhood Learning",
+        "desc": "Discover how music and rhymes support early childhood learning through language, memory, movement, creativity, and social interaction.",
+        "focus_kw": "music and rhymes support early childhood learning",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 98,
+      "type": "post",
+      "url": "https://goldenfernschool.com/importance-of-physical-activity-in-pre-primary-education/",
+      "wp_title": "Importance of Physical Activity in Pre-Primary Education",
+      "modified": "2026-11-20 06:27:45",
+      "elementor": false,
+      "words": 1460,
+      "yoast": {
+        "title": "Importance of Physical Activity in Pre-Primary Education",
+        "desc": "Learn how physical activity in pre-primary education supports children's movement, confidence, communication, social skills, and learning.",
+        "focus_kw": "physical activity in childrenphysical activity in children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 91,
+      "type": "post",
+      "url": "https://goldenfernschool.com/safe-school-environment-helps-children-learn/",
+      "wp_title": "How a Safe and Positive School Environment Helps Children Learn",
+      "modified": "2026-11-20 06:27:49",
+      "elementor": false,
+      "words": 1091,
+      "yoast": {
+        "title": "How a Safe School Environment Helps Children Learn",
+        "desc": "Discover how a safe and positive school environment helps children learn, build confidence, develop social skills, and enjoy early education.",
+        "focus_kw": "Safe School Environment",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 85,
+      "type": "post",
+      "url": "https://goldenfernschool.com/social-skills-in-pre-primary-education/",
+      "wp_title": "Why Social Skills Are Important in Pre-Primary Education",
+      "modified": "2026-11-20 06:23:32",
+      "elementor": false,
+      "words": 631,
+      "yoast": {
+        "title": "Social Skills in Pre-Primary Education: Why They Matter",
+        "desc": "Social skills in pre-primary education help children communicate, share, make friends, work together, and build confidence.",
+        "focus_kw": "Social Skills in Pre-Primary Education",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 74,
+      "type": "post",
+      "url": "https://goldenfernschool.com/how-parents-can-encourage-storytelling-at-home/",
+      "wp_title": "Importance of Storytelling in Early Childhood Education",
+      "modified": "2026-11-20 06:23:36",
+      "elementor": false,
+      "words": 1812,
+      "yoast": {
+        "title": "Importance of Storytelling in Early Childhood Education",
+        "desc": "Why storytelling matters in early childhood: stories help children listen, speak, imagine and share feelings, building language, creativity and confidence.",
+        "focus_kw": "Importance of Storytelling in Early Childhood Education",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 65,
+      "type": "post",
+      "url": "https://goldenfernschool.com/communication-skills-in-pre-primary-children/",
+      "wp_title": "How Pre-Primary Schools Develop Communication Skills in Children",
+      "modified": "2026-11-20 06:24:01",
+      "elementor": false,
+      "words": 2055,
+      "yoast": {
+        "title": "Communication Skills in Pre-Primary Children | Golden Fern",
+        "desc": "How pre-primary schools build young children's communication skills through stories, play and everyday conversation. A Golden Fern School guide.",
+        "focus_kw": "communication skills in pre-primary children",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 62,
+      "type": "page",
+      "url": "https://goldenfernschool.com/blog/",
+      "wp_title": "Blog",
+      "modified": "2026-11-17 17:53:17",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Parenting Tips & School News | Golden Fern School",
+        "desc": "Simple, practical guides for parents of young children, from settling into school to screen time and play-based learning, by Golden Fern School.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 63,
+      "type": "page",
+      "url": "https://goldenfernschool.com/",
+      "wp_title": "Home",
+      "modified": "2026-11-27 11:30:05",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Best Preschool in Miyapur & Ameenpur | Golden Fern School",
+        "desc": "Best preschool in Miyapur and Ameenpur? Golden Fern School is a play school for ages 2.5-6.5: Playgroup, Nursery, LKG and UKG. Visit us in Srivani Nagar.",
+        "focus_kw": "best preschool in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 46,
+      "type": "post",
+      "url": "https://goldenfernschool.com/how-to-choose-the-right-pre-primary-school-for-your-child/",
+      "wp_title": "How to Choose the Right Pre-Primary School for Your Child",
+      "modified": "2026-09-26 10:20:46",
+      "elementor": false,
+      "words": 1240,
+      "yoast": {
+        "title": "Right Pre-Primary School for Your Child: A Parent's Guide",
+        "desc": "Learn how to choose the right pre-primary school for your child. Check teachers, safety, activities, fees, location, and daily routines.",
+        "focus_kw": "right pre-primary school for your child",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 38,
+      "type": "post",
+      "url": "https://goldenfernschool.com/why-pre-primary-school-is-important/",
+      "wp_title": "Why Early Childhood Education Is Important",
+      "modified": "2026-10-16 11:29:01",
+      "elementor": false,
+      "words": 1662,
+      "yoast": {
+        "title": "Why Pre-Primary School Is Important for Young Children",
+        "desc": "Why pre-primary school matters: how the early years build learning, communication, creativity, independence and social skills before formal schooling.",
+        "focus_kw": "Pre-primary school",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 7,
+      "type": "page",
+      "url": "https://goldenfernschool.com/about/",
+      "wp_title": "About Golden Fern: NEP 2020 Play School in Miyapur",
+      "modified": "2026-11-14 11:33:27",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "About Golden Fern School, Preschool in Miyapur",
+        "desc": "Golden Fern School is a play-way preschool in Miyapur, Hyderabad, following NEP 2020 and NCF-FS 2022. Read our mission and philosophy.",
+        "focus_kw": "NEP 2020 play school in Hyderabad",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 8,
+      "type": "page",
+      "url": "https://goldenfernschool.com/programs/",
+      "wp_title": "Preschool in Miyapur: Playgroup, Nursery, LKG and UKG",
+      "modified": "2026-11-27 11:30:24",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Preschool in Miyapur: Playgroup to UKG | Golden Fern",
+        "desc": "Preschool in Miyapur with Playgroup, Nursery, LKG and UKG for ages 2.5-6.5. Golden Fern School teaches through play on an NEP 2020 curriculum. See the programs.",
+        "focus_kw": "preschool in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 9,
+      "type": "page",
+      "url": "https://goldenfernschool.com/facilities/",
+      "wp_title": "Safe Play School Campus in Miyapur",
+      "modified": "2026-11-14 11:33:21",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Campus & Facilities: Safe Preschool in Miyapur | Golden Fern",
+        "desc": "Bright classrooms, a cushioned outdoor play area, CCTV and ID-verified pickup, and strict hygiene. See the Golden Fern campus, then book a visit.",
+        "focus_kw": "safe play school in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 10,
+      "type": "page",
+      "url": "https://goldenfernschool.com/admissions/",
+      "wp_title": "Best Playschool Near Miyapur: Admissions",
+      "modified": "2026-11-27 11:30:33",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Best Playschool Near Miyapur: Admissions | Golden Fern",
+        "desc": "Admissions at Golden Fern School, the best playschool near Miyapur: Playgroup to UKG for ages 2.5-6.5. See the steps and documents, and ask for fees.",
+        "focus_kw": "best playschool near Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 11,
+      "type": "page",
+      "url": "https://goldenfernschool.com/gallery/",
+      "wp_title": "Gallery",
+      "modified": "2026-11-20 05:44:04",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "",
+        "desc": "A glimpse into everyday moments at Golden Fern School, a preschool in Miyapur for playgroup to UKG. Book a tour to see our classrooms in person.",
+        "focus_kw": "",
+        "noindex": "2",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 12,
+      "type": "page",
+      "url": "https://goldenfernschool.com/events/",
+      "wp_title": "Events",
+      "modified": "2026-11-20 05:44:08",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "",
+        "desc": "Festivals, sports days and small celebrations at Golden Fern School, Miyapur. See what is coming up at our preschool and book a visit.",
+        "focus_kw": "",
+        "noindex": "2",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 13,
+      "type": "page",
+      "url": "https://goldenfernschool.com/contact/",
+      "wp_title": "Contact the Best Playschool in Ameenpur, Miyapur",
+      "modified": "2026-11-27 11:30:30",
+      "elementor": false,
+      "words": 0,
+      "yoast": {
+        "title": "Contact the Best Playschool in Ameenpur | Golden Fern",
+        "desc": "Contact Golden Fern School, the best playschool in Ameenpur, Miyapur. Call +91 99122 12382 or visit us in Srivani Nagar. Mon-Fri 9-4, Sat 9-12.",
+        "focus_kw": "best playschool in Ameenpur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 14,
+      "type": "program",
+      "url": "https://goldenfernschool.com/programs/playgroup-pre-nursery/",
+      "wp_title": "Playgroup / Pre-Nursery",
+      "modified": "2026-11-14 11:32:23",
+      "elementor": false,
+      "words": 21,
+      "yoast": {
+        "title": "Playgroup & Pre-Nursery in Miyapur, Hyderabad | Golden Fern",
+        "desc": "A gentle first step into school for 2.5-year-olds: sensory play, social skills and toilet-training support. Enquire about Playgroup at Golden Fern.",
+        "focus_kw": "playgroup in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 15,
+      "type": "program",
+      "url": "https://goldenfernschool.com/programs/nursery/",
+      "wp_title": "Nursery",
+      "modified": "2026-11-14 11:32:27",
+      "elementor": false,
+      "words": 11,
+      "yoast": {
+        "title": "Nursery School in Miyapur, Hyderabad | Golden Fern",
+        "desc": "Nursery for ages 2.5 to 3.5: independence through structured play, storytelling, music, art and motor-skill activities. Book a visit in Miyapur.",
+        "focus_kw": "nursery school in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 16,
+      "type": "program",
+      "url": "https://goldenfernschool.com/programs/lower-kindergarten-lkg/",
+      "wp_title": "Lower Kindergarten (LKG)",
+      "modified": "2026-11-14 11:32:31",
+      "elementor": false,
+      "words": 20,
+      "yoast": {
+        "title": "LKG Admission in Miyapur, Hyderabad | Golden Fern School",
+        "desc": "Lower Kindergarten for ages 3.5 to 4.5: letters, numbers and group activities with play-based early literacy and numeracy. Enquire about LKG seats.",
+        "focus_kw": "LKG admission in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 17,
+      "type": "program",
+      "url": "https://goldenfernschool.com/programs/upper-kindergarten-ukg/",
+      "wp_title": "Upper Kindergarten (UKG)",
+      "modified": "2026-11-18 10:37:59",
+      "elementor": false,
+      "words": 15,
+      "yoast": {
+        "title": "UKG Admission in Miyapur, Hyderabad | Golden Fern School",
+        "desc": "Upper Kindergarten for ages 5.5 to 6.5: reading, writing, numeracy and social skills that make children confident and ready for Grade 1. Enquire now.",
+        "focus_kw": "UKG school in Miyapur",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 18,
+      "type": "facility",
+      "url": "https://goldenfernschool.com/facilities/bright-classrooms/",
+      "wp_title": "Bright Classrooms",
+      "modified": "2026-11-20 06:22:48",
+      "elementor": false,
+      "words": 18,
+      "yoast": {
+        "title": "Bright Classrooms at Our Miyapur Preschool | Golden Fern",
+        "desc": "Bright, spacious classrooms with age-appropriate learning materials and activity corners for Playgroup to UKG at Golden Fern School, Miyapur.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 19,
+      "type": "facility",
+      "url": "https://goldenfernschool.com/facilities/outdoor-play-area/",
+      "wp_title": "Outdoor Play Area",
+      "modified": "2026-11-20 06:22:51",
+      "elementor": false,
+      "words": 15,
+      "yoast": {
+        "title": "Outdoor Play Area for Preschoolers in Miyapur | Golden Fern",
+        "desc": "Safe, cushioned outdoor play zones with swings, slides and sand pits, where children at Golden Fern School in Miyapur play every day.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 20,
+      "type": "facility",
+      "url": "https://goldenfernschool.com/facilities/safety-security/",
+      "wp_title": "Safety & Security",
+      "modified": "2026-11-27 11:28:34",
+      "elementor": false,
+      "words": 17,
+      "yoast": {
+        "title": "Preschool Safety & Security in Miyapur | Golden Fern School",
+        "desc": "CCTV monitoring, a secure single entry and exit, ID-verified pickup and fully childproofed rooms. How Golden Fern keeps every child safe.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 21,
+      "type": "facility",
+      "url": "https://goldenfernschool.com/facilities/hygiene-standards/",
+      "wp_title": "Hygiene Standards",
+      "modified": "2026-11-20 06:22:57",
+      "elementor": false,
+      "words": 13,
+      "yoast": {
+        "title": "Preschool Hygiene Standards in Miyapur | Golden Fern School",
+        "desc": "Regular sanitisation, child-friendly washrooms and clean, nutritious snacks. See the hygiene standards at Golden Fern School, Miyapur.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    },
+    {
+      "id": 3,
+      "type": "page",
+      "url": "https://goldenfernschool.com/privacy-policy/",
+      "wp_title": "Privacy Policy",
+      "modified": "2026-11-27 11:28:28",
+      "elementor": false,
+      "words": 585,
+      "yoast": {
+        "title": "Privacy Policy | Golden Fern School",
+        "desc": "How Golden Fern School collects and uses the details you send through the website, cookies, your rights and how to contact us.",
+        "focus_kw": "",
+        "noindex": "",
+        "canonical": ""
+      },
+      "rankmath": null,
+      "aioseo": null
+    }
+  ]
+}
